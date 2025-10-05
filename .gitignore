@@ -1,0 +1,25 @@
+# PostgreSQL Search Examples .gitignore
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# PostgreSQL data
+pgdata/
+*.dump
+*.sql.backup
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
+*/.env

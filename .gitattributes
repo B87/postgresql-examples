@@ -1,0 +1,17 @@
+# PostgreSQL Search Examples - Git Attributes
+
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# SQL files should always use LF
+*.sql text eol=lf
+
+# Shell scripts should always use LF
+*.sh text eol=lf
+
+# Markdown files
+*.md text
+
+# YAML files
+*.yml text
+*.yaml text
